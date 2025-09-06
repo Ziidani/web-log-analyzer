@@ -1,0 +1,14 @@
+{
+    "max_private_ip_requests": 100,
+    "max_requests_per_ip": 1000,
+    "max_suspicious_url_requests": 5,
+    "error_threshold": 0.1,
+    "suspicious_keywords": [
+        "admin", "login", "wp-admin", "config", ".env", 
+        "phpmyadmin", "shell", "cmd", "exec", "bash",
+        "password", "secret", "token", "api-key"
+    ],
+    "ignore_patterns": [
+        "\\.(css|js|jpg|jpeg|png|gif|ico|svg|woff|woff2|ttf|eot)$"
+    ]
+}
